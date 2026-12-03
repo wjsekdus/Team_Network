@@ -93,10 +93,6 @@ PoliceAndThief/
 └── gradle/libs.versions.toml  버전 카탈로그
 ```
 
-> 요청서의 예시 구조(`composeApp` 하나)와 달리 `androidApp` 과 `shared` 모듈이 추가되어 있습니다.
-> - `androidApp`: AGP 9 부터 KMP 모듈에 `com.android.application` 을 함께 적용할 수 없어 JetBrains 공식 템플릿처럼 분리했습니다.
-> - `shared`: 서버(JVM)와 앱이 **같은 DTO 코드**를 써서 API 계약 불일치를 컴파일 단계에서 막기 위해 분리했습니다.
-
 ## 빠른 실행 (Windows)
 
 ### 1) 서버
